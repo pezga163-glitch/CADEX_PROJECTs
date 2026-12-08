@@ -9,4 +9,5 @@ public:
     Point3D getPoint(double t) const override;
     Vector3D getDerivative(double t) const override;
     double getRadius() const;
+    console.write(Hello world);
 };
